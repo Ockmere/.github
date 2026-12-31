@@ -13,3 +13,7 @@ Ockmere is a Windows editor for scientific writing. Drag a number in a paragraph
 Ockmere 是一款 Windows 科学写作软件。拖动文中的一个数，公式、图形与结论随之而变。将文章导出为交互式网页，读者也能动手验证。
 
 **公开测试筹备中，尚未开放下载。** [体验交互式官网](https://ockmere.github.io/zh/) · [产品与支持](https://github.com/Ockmere/Ockmere/blob/main/README.zh-CN.md) · [使用交流](https://github.com/Ockmere/Ockmere/discussions/categories/q-a)
+
+For privacy, copyright, business or other nonpublic matters, email [Ockmere@proton.me](mailto:Ockmere@proton.me).
+
+隐私、版权、商务及其他不宜公开的事项，请联系 [Ockmere@proton.me](mailto:Ockmere@proton.me)。
